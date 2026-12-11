@@ -6,7 +6,7 @@
 		"email": "ryanjwendell@gmail.com",
 		"phone": "(224) 723-4213",
 		"url": "https://rwendell.github.io",
-		"summary": "Software engineer with 5 years building full-stack features, API integrations, and data pipelines for enterprise financial and security platforms. Recent work spans AI agent tooling in TypeScript and Go systems on Linux, backed by Nix-based image builds.",
+		"summary": "Software engineer with 5 years of experience across full-stack enterprise platforms, security tooling, and open-source systems.",
 		"location": {
 			"city": "Chicago",
 			"region": "Illinois",
@@ -32,12 +32,12 @@
 			"url": "https://www.linkedin.com/company/3831/",
 			"startDate": "2022-08",
 			"endDate": "2026-02",
-			"summary": "Full-stack engineer on enterprise financial platforms, owning feature delivery and cross-functional collaboration across international teams.",
+			"summary": "Full-stack engineer on enterprise financial platforms, focused on API design, data pipelines, and cross-functional delivery with international teams.",
 			"highlights": [
-				"Led end-to-end delivery of production features and integrations, from API design through deployment and monitoring, and staffed on-call rotations triaging team-wide incidents.",
-				"Optimized Oracle SQL schemas and stored procedures, JPA/Hibernate mappings, and high-throughput Apache Kafka pipelines processing 2.5M daily transactions.",
-				"Developed full-stack features in TypeScript, React, and Redux on the frontend and Spring Boot with Java 21 on the backend, integrating with internal systems.",
-				"Consolidated disparate historical storage into Snowflake on Azure, reducing storage costs while keeping data highly available for cross-functional teams."
+				"Led end-to-end delivery of production features and integrations, covering requirements, API design, testing, deployment, monitoring, and production support.",
+				"Optimized Oracle SQL schemas, JPA/Hibernate mappings, and Apache Kafka pipelines that process 2.5M daily transactions.",
+				"Developed full-stack features with TypeScript, React, and Redux on the front end and Spring Boot with Java 21 on the back end, integrating internal enterprise systems.",
+				"Consolidated disparate historical storage into Snowflake on Azure to reduce storage costs, and moved on-prem workloads onto Azure with its monitoring tools."
 			]
 		},
 		{
@@ -50,7 +50,7 @@
 			"highlights": [
 				"Built a React/Redux security dashboard for automated vulnerability detection and remediation across source code, developer environments, and CI/CD pipelines.",
 				"Resolved critical logic flaws in security risk-scoring algorithms, improving data accuracy and reducing false-positive alerts for enterprise clients.",
-				"Implemented Jest and Cypress suites, including real-time browser tests, tightening feature reliability and UI performance across staging and production."
+				"Implemented Jest and Cypress suites covering end-to-end browser tests, improving feature reliability and UI performance across staging and production."
 			]
 		},
 		{
@@ -59,9 +59,9 @@
 			"url": "https://www.linkedin.com/company/44730/",
 			"startDate": "2021-03",
 			"endDate": "2021-12",
-			"summary": "Automation consulting for business processes across OCR, HR, and fundraising departments.",
+			"summary": "Full-stack automation for enterprise business processes across OCR, HR, and fundraising clients.",
 			"highlights": [
-				"Orchestrated full-stack automation in C#/.NET and SQL for OCR, HR, and fundraising workflows."
+				"Orchestrated full-stack automation with C#/.NET and SQL for enterprise workflows spanning OCR, HR, and fundraising departments."
 			]
 		}
 	],
@@ -71,34 +71,34 @@
 			"description": "Local-first CLI that runs OpenCode agent prompts to generate grounded resumes, proposals, and application answers from a career fact bank.",
 			"url": "https://github.com/rwendell/dossier",
 			"highlights": [
-				"Designed an OpenCode agent pipeline that produces tailored resumes, proposals, and application answers from a local career fact bank",
-				"Traced every generated claim to source evidence and validated output before rendering"
+				"Engineered an OpenCode agent pipeline that generates tailored resumes, proposals, and application answers from a local career fact bank",
+				"Published a global CLI package with XDG data paths, mode-aware caching, Puppeteer-based PDF rendering, and per-claim evidence traces"
 			],
 			"keywords": [
 				"TypeScript",
-				"Node.js",
-				"AI Agents",
+				"Node",
 				"LLM",
+				"AI Agents",
 				"Prompt Engineering",
-				"CLI",
-				"Puppeteer"
+				"Puppeteer",
+				"CLI"
 			]
 		},
 		{
-			"name": "SlippiOS",
-			"description": "Open-source Melee console image that boots a fullscreen shell and keeps games, settings, and replays on a USB stick.",
-			"url": "https://github.com/SlippiOS/SlippiOS",
+			"name": "Meal Planner",
+			"description": "Full-stack household meal-planning app with shared weekly planning, leftover tracking, and synchronized grocery lists.",
+			"url": "https://github.com/rwendell/meal-planner",
 			"highlights": [
-				"Nix-packaged a bootable Linux image with A/B system updates, browser sign-in, Wi-Fi setup, and signed Secure Boot images",
-				"Wrote the Go backend and Cobra CLI that handles network ISO upload and device setup"
+				"Shipped a multi-user SvelteKit, TypeScript, and Convex application with Vite, covering household onboarding, real-time shared planning, and a Google OAuth2 flow with redirect and session handling",
+				"Defined a focused product experience spanning meal management, weekly planning, household collaboration, leftover tracking, and synchronized shopping lists"
 			],
 			"keywords": [
-				"Go",
-				"Nix",
-				"Linux",
-				"Secure Boot",
-				"Cobra",
-				"Shell"
+				"TypeScript",
+				"SvelteKit",
+				"Convex",
+				"Vite",
+				"Tailwind CSS",
+				"OAuth2"
 			]
 		}
 	],
@@ -111,8 +111,6 @@
 				"Go",
 				"Kotlin",
 				"Python",
-				"React",
-				"Spring Boot",
 				"C#/.NET"
 			]
 		},
@@ -124,9 +122,7 @@
 				"Snowflake",
 				"Azure",
 				"REST APIs",
-				"OAuth",
-				"JSON",
-				"Webhooks"
+				"GraphQL"
 			]
 		},
 		{
@@ -135,11 +131,9 @@
 				"Git",
 				"Jest",
 				"Cypress",
-				"CI/CD",
-				"API Design",
 				"Test-Driven Development",
-				"Accessibility (a11y)",
-				"Agile/Scrum"
+				"CI/CD",
+				"API Design"
 			]
 		}
 	],
