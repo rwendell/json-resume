@@ -32,7 +32,7 @@
 			"url": "https://www.linkedin.com/company/3831/",
 			"startDate": "2022-08",
 			"endDate": "2026-02",
-			"summary": "Full-stack engineer on enterprise financial platforms, focused on API design, data pipelines, and cross-functional delivery with international teams.",
+			"summary": "Full-stack engineer embedded with international business and engineering teams on enterprise financial platforms.",
 			"highlights": [
 				"Led end-to-end delivery of production features and integrations, covering requirements, API design, testing, deployment, monitoring, and production support.",
 				"Optimized Oracle SQL schemas, JPA/Hibernate mappings, and Apache Kafka pipelines that process 2.5M daily transactions.",
@@ -46,7 +46,7 @@
 			"url": "https://www.linkedin.com/company/36107929/",
 			"startDate": "2021-12",
 			"endDate": "2022-06",
-			"summary": "Security tooling for automated vulnerability detection and remediation across source code, developer environments, and CI/CD pipelines.",
+			"summary": "Consulting engineer on a vulnerability-management product for enterprise clients.",
 			"highlights": [
 				"Built a React/Redux security dashboard for automated vulnerability detection and remediation across source code, developer environments, and CI/CD pipelines.",
 				"Resolved critical logic flaws in security risk-scoring algorithms, improving data accuracy and reducing false-positive alerts for enterprise clients.",
@@ -59,7 +59,7 @@
 			"url": "https://www.linkedin.com/company/44730/",
 			"startDate": "2021-03",
 			"endDate": "2021-12",
-			"summary": "Full-stack automation for enterprise business processes across OCR, HR, and fundraising clients.",
+			"summary": "Consulting developer supporting a portfolio of enterprise clients, each with distinct compliance and workflow needs.",
 			"highlights": [
 				"Orchestrated full-stack automation with C#/.NET and SQL for enterprise workflows spanning OCR, HR, and fundraising departments."
 			]
@@ -68,10 +68,10 @@
 	"projects": [
 		{
 			"name": "dossier",
-			"description": "Local-first CLI that runs OpenCode agent prompts to generate grounded resumes, proposals, and application answers from a career fact bank.",
+			"description": "Local-first CLI that runs agent prompts to generate grounded resumes, proposals, and application answers from a career fact bank.",
 			"url": "https://github.com/rwendell/dossier",
 			"highlights": [
-				"Engineered an OpenCode agent pipeline that generates tailored resumes, proposals, and application answers from a local career fact bank",
+				"Engineered an agent pipeline that generates tailored resumes, proposals, and application answers from a local career fact bank",
 				"Published a global CLI package with XDG data paths, mode-aware caching, Puppeteer-based PDF rendering, and per-claim evidence traces"
 			],
 			"keywords": [
